@@ -1,0 +1,119 @@
+<resources>
+    <string name="app_name" translatable="false">מנ\"א בריא - תלמידים</string>
+    <string name="tv_title">Title</string>
+    <string name="ed_user">Enter your email</string>
+    <string name="ed_password">Enter your password</string>
+    <string name="bt_signin">Sign In</string>
+    <string name="bt_signup">Sign Up</string>
+    <string name="ed_number">Your phone number</string>
+    <string-array name="prefix_array">
+        <item>050</item>
+        <item>051</item>
+        <item>052</item>
+        <item>053</item>
+        <item>054</item>
+        <item>055</item>
+        <item>058</item>
+    </string-array>
+    <string-array name="order_statuses">
+        <item>Pending</item>
+        <item>Payment authorized</item>
+        <item>Preparing</item>
+        <item>Ready for pickup</item>
+        <item>Done/Canceled</item>
+    </string-array>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="qr_scanner">QR Scanner</string>
+    <string name="my_profile">My profile</string>
+    <string name="complaints">File a complaint</string>
+    <string name="open">Open Drawer</string>
+    <string name="close">Close Drawer</string>
+    <string name="home">Home\n</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="not_yet_registered_signup">Not yet registered? Signup</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="already_a_user_login">Already a user? Login</string>
+    <string name="complaint">Complaint</string>
+    <string name="choose_relevance">Choose relevance:</string>
+    <string name="title">Title...</string>
+    <string name="complaint_text">Complaint text...</string>
+    <string name="send">Send</string>
+    <string name="inbox">My inbox</string>
+    <string name="logout">Log out</string>
+    <string name="this_app_version">App version: 0.14\n</string>
+    <string name="dish_name">Dish name</string>
+    <string name="price_0">Price: $0</string>
+    <string name="view_allergies">View allergies</string>
+    <string name="description_of_the_dish_goes_here">Description of the dish goes here...</string>
+    <string name="_0_0">0.0</string>
+    <string name="_0">(0)</string>
+    <string name="send_complaint">Send Complaint</string>
+    <string name="commentaries">Commentaries</string>
+    <string name="allergies">Allergies</string>
+    <string name="this_dish_is_allergen_free">This dish is allergen-free!</string>
+    <string name="add_a_comment">Add a comment...</string>
+    <string name="sample_comment_text">Sample comment text</string>
+    <string name="date">Date</string>
+    <string name="your_inbox_is_empty">Your inbox is empty...</string>
+    <string name="nickname">"nickname "</string>
+    <string name="save">Save</string>
+    <string name="manage_allergies">Manage allergies</string>
+    <string name="available_allergies">Available Allergies</string>
+    <string name="your_allergies">Your Allergies</string>
+    <string name="scan_product_qr">Scan product QR</string>
+    <string name="not_logged_in">Not Logged In</string>
+    <string name="contact_support">Contact Support:</string>
+    <string name="whatsapp_support_button">Whatsapp support button</string>
+    <string name="telegram_support_button">Telegram support button</string>
+    <string name="allergy_name">allergy name</string>
+    <string name="allergy_icon">allergy icon</string>
+    <string name="user_profile_picture">User Profile Picture</string>
+    <string name="heart_icon">Heart icon</string>
+    <string name="_0_">0</string>
+    <string name="complaint_photo">Complaint photo</string>
+    <string name="complaint_title">Complaint Title</string>
+    <string name="dish_name_general">Dish Name/General</string>
+    <string name="this_is_a_snippet_of_the_complaint_that_ends_with_dots">This is a snippet of the complaint that ends with dots...</string>
+    <string name="answered_not_icon">Answered/not icon</string>
+    <string name="no_answer">No Answer</string>
+    <string name="send_icon">Send icon</string>
+    <string name="flashlight_button">Flashlight button</string>
+    <string name="dish_picture">Dish picture</string>
+    <string name="this_dish_is_vegan_friendly">This dish is vegan-friendly</string>
+    <string name="dish_of_the_day">Dish of the day</string>
+    <string name="your_stats">Your Stats</string>
+    <string name="dishes_scanned_0">Dishes scanned: 0</string>
+    <string name="likes_received_0">Likes received: 0</string>
+    <string name="complaints_filed_0">Complaints filed: 0</string>
+    <string name="log_in_to_see_your_stats">Log in to see your stats!</string>
+    <string name="scan_qr_code">Scan QR Code</string>
+    <string name="no_commentaries_yet_leave_one">No commentaries yet... Leave one!</string>
+    <string name="no_complaints_yet">No complaints yet</string>
+    <string name="your_profile_image">Your profile image</string>
+    <string name="edit_profile_picture">Edit Profile Picture</string>
+    <string name="logout_button">Logout Button</string>
+    <string name="settings_icon">Settings icon</string>
+    <string name="available_allergen">Available allergen</string>
+    <string name="delete_allergen">Delete allergen</string>
+    <string name="add_allergen">Add allergen</string>
+    <string name="user_allergen">User allergen</string>
+    <string name="mana_briya_students">Mana Briya - students</string>
+    <string name="logo">Logo</string>
+    <string name="send_comment">Send comment</string>
+    <string name="complaint_text_">Complaint text:</string>
+    <string name="answer">Answer:</string>
+    <string name="complaint_answer">Complaint answer...</string>
+    <string name="save_icon">Save icon</string>
+    <string name="scanned_dish">Scanned dish</string>
+    <string name="dishes_menu">Dishes menu</string>
+    <string name="user_complaints">User complaints</string>
+    <string name="add_to_cart">Add to cart</string>
+    <string name="my_cart">My cart</string>
+    <string name="students_orders">Students orders</string>
+    <string name="subtotal">Subtotal:</string>
+    <string name="your_cart_is_empty">Your cart is empty</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="DecoratedBarcodeView">
+        <attr name="zxing_mask_color" format="color" />
+        <attr name="zxing_framing_rect_color" format="color" />
+        <attr name="zxing_laser_color" format="color" />
+        <attr name="zxing_frame_color" format="color" />
+        <attr name="zxing_scanner_alpha" format="integer" />
+    </declare-styleable>
+</resources>

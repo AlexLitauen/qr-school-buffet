@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:padding="16dp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Изображение блюда -->
+        <ImageView
+            android:id="@+id/imageDish"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/dish_placeholder" />
+
+        <!-- Кнопка выбора изображения -->
+        <Button
+            android:id="@+id/buttonSelectImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select photo" />
+
+        <!-- Название блюда -->
+        <EditText
+            android:id="@+id/editTextName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Dish Name" />
+
+        <!-- Описание блюда -->
+        <EditText
+            android:id="@+id/editTextDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Description" />
+        <Button
+            android:id="@+id/buttonGenerateDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Generate description" />
+
+        <!-- Allergies Section -->
+        <!-- Button to launch the multi-choice allergies dialog -->
+        <Button
+            android:id="@+id/buttonSelectAllergies"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Allergies" />
+
+        <!-- TextView to display selected allergies -->
+        <TextView
+            android:id="@+id/textViewSelectedAllergies"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No allergies selected"
+            android:paddingTop="4dp"
+            android:textSize="14sp" />
+
+
+        <!-- Цена -->
+        <EditText
+            android:id="@+id/editTextPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price"
+            android:inputType="numberDecimal" />
+
+        <!-- Чекбокс для веганского блюда -->
+        <CheckBox
+            android:id="@+id/checkBoxVegan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vegan Dish" />
+
+    </LinearLayout>
+</ScrollView>

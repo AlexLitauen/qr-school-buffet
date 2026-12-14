@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/rounded_corner"
+    android:backgroundTint="@color/pastel"
+    android:layout_margin="4dp">
+
+    <!-- Allergen Name -->
+    <TextView
+        android:id="@+id/tv_allergen_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/available_allergen"
+        android:textSize="16sp"
+        android:fontFamily="sans-serif-medium"
+        android:textColor="@color/payne_gray"
+        android:padding="10dp" />
+
+    <!-- Delete Button -->
+    <ImageView
+        android:id="@+id/iv_add_allergen"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:src="@drawable/ic_plus"
+        android:contentDescription="@string/add_allergen"
+        android:padding="4dp"
+        app:tint="@color/payne_gray" />
+</LinearLayout>
