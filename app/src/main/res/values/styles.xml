@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here -->
+        <item name="colorPrimary">@color/red</item> <!-- Toolbar color -->
+        <item name="colorPrimaryDark">@color/payne_gray</item> <!-- Status bar color -->
+        <item name="colorAccent">@color/red</item> <!-- Accent color (buttons, etc.) -->
+        <item name="android:textColor">@color/red</item> <!-- Main text color -->
+        <item name="android:itemBackground">@color/red</item>
+        <item name="android:buttonStyle">@style/CustomButtonStyle</item> <!-- Custom button style -->
+        <item name="android:windowBackground">@color/pastel</item> <!-- Background color -->
+    </style>
+
+    <!-- Button style -->
+    <style name="CustomButtonStyle" parent="Widget.AppCompat.Button">
+        <item name="android:backgroundTint">@color/red</item> <!-- Button background -->
+        <item name="android:textColor">@color/white</item> <!-- Button text color -->
+    </style>
+
+    <!-- Custom theme for ZXing CaptureActivity -->
+    <style name="zxingTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="zxing_mask_color">@android:color/darker_gray</item> <!-- Scanner mask color -->
+        <item name="zxing_framing_rect_color">@android:color/holo_blue_dark</item> <!-- Framing rect color -->
+        <item name="zxing_laser_color">@android:color/holo_red_light</item> <!-- Laser color -->
+    </style>
+
+    <!-- App loading screen theme -->
+    <style name="SplashTheme" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/red</item>
+        <item name="postSplashScreenTheme">@style/AppTheme</item>
+        <item name="windowSplashScreenAnimationDuration">300</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/mb_logo_svg</item>
+    </style>
+</resources>

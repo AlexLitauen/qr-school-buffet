@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:layout_margin="8dp"
+    android:background="@drawable/edit_border"
+    android:gravity="center_vertical"
+    android:layout_marginBottom="4dp">
+
+    <!-- Complaint Image -->
+    <ImageView
+        android:id="@+id/ivComplaintThumbnail"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginEnd="8dp"
+        android:contentDescription="@string/complaint_photo"
+        android:scaleType="centerCrop"
+        android:src="@drawable/iv_no_burger"/>
+
+    <!-- Middle Section -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_vertical">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvComplaintTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/complaint_title"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="@color/red" />
+
+        <!-- Relevance -->
+        <TextView
+            android:id="@+id/tvComplaintRelevance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/dish_name_general"
+            android:textSize="14sp"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="@color/payne_gray" />
+
+        <!-- One Line of Text -->
+        <TextView
+            android:id="@+id/tvComplaintSnippet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/this_is_a_snippet_of_the_complaint_that_ends_with_dots"
+            android:textSize="14sp"
+            android:ellipsize="end"
+            android:singleLine="true"
+            android:textColor="@color/payne_gray" />
+    </LinearLayout>
+
+    <!-- Answer Status -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Red Dot for Answer -->
+        <ImageView
+            android:id="@+id/ivAnswerStatusDot"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:background="@drawable/red_circle"
+            android:contentDescription="@string/answered_not_icon"
+            android:visibility="gone" />
+
+        <!-- Text for Answer Status -->
+        <TextView
+            android:id="@+id/tvComplaintAnswerStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/no_answer"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:textColor="@color/payne_gray" />
+    </LinearLayout>
+</LinearLayout>
