@@ -6,7 +6,7 @@ An Android application built to digitize the school cafeteria experience, provid
 
 > **Visual Documentation & APK:**  
 > Full UI walkthroughs, annotated screenshots, UML class diagrams, database schemas, and test reports are available in the project book included in this repository: **[`טיק פרוייקט מנא בריא.pdf`](./טיק%20פרוייקט%20מנא%20בריא.pdf)**.  
-> A pre-built installation package is also provided in **[`ManaBriya.apk`](./ManaBriya.apk)** *(Note: remote dish and complaint images hosted on Firebase Storage may no longer load due to Firebase Storage billing policy changes; all original UI states are documented in the PDF report).*
+> A pre-built installation package is also provided in **[`ManaBriya.apk`](./MudisFinal.apk)** *(Note: remote dish and complaint images hosted on Firebase Storage may no longer load due to Firebase Storage billing policy changes; all original UI states are documented in the PDF report).*
 
 ---
 
